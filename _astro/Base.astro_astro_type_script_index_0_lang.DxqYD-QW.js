@@ -1,1 +1,0 @@
-import{i as e}from"./track.COSp6Rfz.js";e(),document.addEventListener(`sion:consent`,t=>{t.detail?.stats&&e(!0)});
