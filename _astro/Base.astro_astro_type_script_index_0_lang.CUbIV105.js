@@ -1,1 +1,0 @@
-import{i as e}from"./track.boKmFfbK.js";e(),document.addEventListener(`sion:consent`,t=>{t.detail?.stats&&e(!0)});

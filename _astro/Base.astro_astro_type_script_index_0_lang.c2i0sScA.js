@@ -1,0 +1,1 @@
+import{i as e}from"./track.C0vK-iUX.js";e(),document.addEventListener(`sion:consent`,t=>{t.detail?.stats&&e(!0)});
